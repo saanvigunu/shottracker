@@ -1,0 +1,71 @@
+{
+  "notice": "FICTIONAL sample data for trying out the commands. These are not anyone's real shooting sessions.",
+  "sessions": [
+    {
+      "date": "2026-11-01",
+      "notes": "fictional sample session",
+      "shots": {
+        "layup": {
+          "makes": 8,
+          "attempts": 10
+        },
+        "free_throw": {
+          "makes": 6,
+          "attempts": 10
+        },
+        "left_wing_3": {
+          "makes": 3,
+          "attempts": 10
+        }
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "notes": "fictional sample session",
+      "shots": {
+        "layup": {
+          "makes": 9,
+          "attempts": 10
+        },
+        "free_throw": {
+          "makes": 7,
+          "attempts": 10
+        },
+        "left_wing_3": {
+          "makes": 4,
+          "attempts": 10
+        },
+        "right_elbow": {
+          "makes": 5,
+          "attempts": 10
+        }
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "notes": "fictional sample session",
+      "shots": {
+        "layup": {
+          "makes": 9,
+          "attempts": 10
+        },
+        "free_throw": {
+          "makes": 8,
+          "attempts": 10
+        },
+        "left_wing_3": {
+          "makes": 5,
+          "attempts": 10
+        },
+        "right_elbow": {
+          "makes": 6,
+          "attempts": 10
+        },
+        "top_3": {
+          "makes": 2,
+          "attempts": 10
+        }
+      }
+    }
+  ]
+}
